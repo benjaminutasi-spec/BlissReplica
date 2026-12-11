@@ -1,5 +1,4 @@
 ﻿package com.blissreplica;
-
 import com.blissreplica.ability.GemAbilityManager;
 import com.blissreplica.data.PlayerGemData;
 import com.blissreplica.gem.GemType;
