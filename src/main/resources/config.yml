@@ -1,0 +1,14 @@
+﻿default-energy: 5
+initial-shared-pool: 0
+energy-gain-on-kill: 1
+energy-loss-on-death: 1
+drop-energy-bottle-at-max: true
+gem-material: AMETHYST_SHARD
+primary-cooldown-seconds: 15
+secondary-cooldown-seconds: 35
+ritual-duration-seconds: 20
+broadcast-rituals: true
+block-gem-drop: true
+block-gem-containers: true
+block-gem-item-frames: true
+enable-custom-recipes: true

@@ -1,0 +1,25 @@
+﻿name: BlissReplica
+version: 3.0.0
+main: com.blissreplica.BlissReplicaPlugin
+api-version: "1.21"
+folia-supported: false
+description: Season 3 Bliss SMP replica for Paper & Purpur 1.21.11
+commands:
+  bliss:
+    description: Bliss SMP gem, trust, pool, items, and admin commands
+    aliases: [gem]
+    usage: /<command> <info|bag|pool|givegem|giveitem|trust|untrust|setgem|setenergy|settier|reload>
+    permission: blissreplica.use
+  trust:
+    description: Trust a player so your Bliss abilities do not hit them
+    usage: /<command> <player>
+    permission: blissreplica.use
+  untrust:
+    description: Untrust a player
+    usage: /<command> <player>
+    permission: blissreplica.use
+permissions:
+  blissreplica.use:
+    default: true
+  blissreplica.admin:
+    default: op
